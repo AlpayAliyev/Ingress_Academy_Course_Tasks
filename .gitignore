@@ -1,0 +1,38 @@
+### Compiled Java ###
+*.class
+*.jar
+*.war
+*.ear
+
+### Build Output ###
+out/
+bin/
+build/
+target/
+dist/
+nbbuild/
+nbdist/
+
+### IntelliJ IDEA ###
+.idea/
+*.iml
+
+### Eclipse ###
+.apt_generated/
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+
+### NetBeans ###
+nbproject/private/
+.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+### OS Files ###
+.DS_Store
+Thumbs.db
